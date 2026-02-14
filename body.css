@@ -1,0 +1,24 @@
+.jack{
+    background-color: azure;
+    margin: auto 30%;
+    width: 420px;
+    padding: 10px;
+    border-radius: 10px;
+}
+button{
+    background-color: yellow;
+}
+img{
+    border-radius: 10px;
+width: 100%;
+}
+.james{
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;
+}
+.john{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
